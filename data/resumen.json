@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T22:56:11.464031Z",
+  "actualizado": "2026-11-28T21:53:18.648832Z",
   "dias": [
     "2026-09-29",
     "2026-09-30",
@@ -59,64 +59,65 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27"
   ],
   "modelo_norden": {
-    "n_calibracion": 1807,
-    "c0": 0.289,
-    "c1": 0.054
+    "n_calibracion": 1831,
+    "c0": 0.293,
+    "c1": 0.056
   },
   "por_estacion": {
     "Oyarvide (Punta Indio)": {
       "shn": {
-        "n": 181,
-        "mae_alt_m": 0.129,
-        "sesgo_alt_m": 0.056,
-        "mae_hora_min": 35.7,
-        "sesgo_hora_min": -5.7
+        "n": 184,
+        "mae_alt_m": 0.13,
+        "sesgo_alt_m": 0.055,
+        "mae_hora_min": 35.3,
+        "sesgo_hora_min": -5.8
       }
     },
     "La Plata": {
       "shn": {
-        "n": 163,
+        "n": 167,
         "mae_alt_m": 0.135,
-        "sesgo_alt_m": 0.025,
-        "mae_hora_min": 41.6,
-        "sesgo_hora_min": -15.2
+        "sesgo_alt_m": 0.026,
+        "mae_hora_min": 42.0,
+        "sesgo_hora_min": -15.4
       }
     },
     "Buenos Aires": {
       "shn": {
-        "n": 177,
+        "n": 180,
         "mae_alt_m": 0.131,
-        "sesgo_alt_m": 0.057,
-        "mae_hora_min": 38.2,
-        "sesgo_hora_min": -11.2
+        "sesgo_alt_m": 0.059,
+        "mae_hora_min": 38.6,
+        "sesgo_hora_min": -11.8
       }
     },
     "San Fernando": {
       "shn": {
-        "n": 172,
-        "mae_alt_m": 0.135,
-        "sesgo_alt_m": 0.033,
-        "mae_hora_min": 46.2,
-        "sesgo_hora_min": -15.9
+        "n": 174,
+        "mae_alt_m": 0.136,
+        "sesgo_alt_m": 0.035,
+        "mae_hora_min": 45.9,
+        "sesgo_hora_min": -15.5
       },
       "ina": {
-        "n": 161,
-        "mae_alt_m": 0.141,
-        "sesgo_alt_m": 0.012,
-        "mae_hora_min": 53.6,
-        "sesgo_hora_min": 20.3
+        "n": 163,
+        "mae_alt_m": 0.143,
+        "sesgo_alt_m": 0.016,
+        "mae_hora_min": 54.0,
+        "sesgo_hora_min": 20.1
       }
     },
     "Pilote Norden": {
       "mod": {
-        "n": 170,
-        "mae_alt_m": 0.257,
-        "sesgo_alt_m": -0.003,
+        "n": 172,
+        "mae_alt_m": 0.256,
+        "sesgo_alt_m": -0.005,
         "mae_hora_min": 55.7,
-        "sesgo_hora_min": 18.0
+        "sesgo_hora_min": 18.4
       }
     }
   }

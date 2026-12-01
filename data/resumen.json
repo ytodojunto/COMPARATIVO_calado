@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T21:56:27.712710Z",
+  "actualizado": "2026-12-01T05:03:30.570335Z",
   "dias": [
     "2026-09-29",
     "2026-09-30",
@@ -61,48 +61,49 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-30"
   ],
   "modelo_norden": {
-    "n_calibracion": 1855,
-    "c0": 0.292,
-    "c1": 0.056
+    "n_calibracion": 1903,
+    "c0": 0.298,
+    "c1": 0.055
   },
   "por_estacion": {
     "Oyarvide (Punta Indio)": {
       "shn": {
-        "n": 187,
+        "n": 190,
         "mae_alt_m": 0.131,
         "sesgo_alt_m": 0.059,
-        "mae_hora_min": 35.0,
-        "sesgo_hora_min": -6.0
+        "mae_hora_min": 34.9,
+        "sesgo_hora_min": -5.7
       }
     },
     "La Plata": {
       "shn": {
-        "n": 171,
+        "n": 174,
         "mae_alt_m": 0.136,
-        "sesgo_alt_m": 0.028,
-        "mae_hora_min": 41.6,
+        "sesgo_alt_m": 0.031,
+        "mae_hora_min": 42.0,
         "sesgo_hora_min": -15.6
       }
     },
     "Buenos Aires": {
       "shn": {
-        "n": 184,
-        "mae_alt_m": 0.133,
+        "n": 186,
+        "mae_alt_m": 0.132,
         "sesgo_alt_m": 0.06,
-        "mae_hora_min": 37.9,
-        "sesgo_hora_min": -11.7
+        "mae_hora_min": 38.2,
+        "sesgo_hora_min": -11.3
       }
     },
     "San Fernando": {
       "shn": {
-        "n": 178,
-        "mae_alt_m": 0.137,
-        "sesgo_alt_m": 0.036,
-        "mae_hora_min": 45.1,
-        "sesgo_hora_min": -15.4
+        "n": 180,
+        "mae_alt_m": 0.136,
+        "sesgo_alt_m": 0.035,
+        "mae_hora_min": 45.4,
+        "sesgo_hora_min": -15.0
       },
       "ina": {
         "n": 167,
@@ -114,10 +115,10 @@
     },
     "Pilote Norden": {
       "mod": {
-        "n": 176,
-        "mae_alt_m": 0.254,
-        "sesgo_alt_m": -0.001,
-        "mae_hora_min": 54.9,
+        "n": 177,
+        "mae_alt_m": 0.255,
+        "sesgo_alt_m": -0.003,
+        "mae_hora_min": 54.7,
         "sesgo_hora_min": 18.2
       }
     }

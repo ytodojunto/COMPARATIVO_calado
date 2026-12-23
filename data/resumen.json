@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:32:44.450607Z",
+  "actualizado": "2026-12-23T20:11:40.015359Z",
   "dias": [
     "2026-09-29",
     "2026-09-30",
@@ -73,10 +73,11 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "modelo_norden": {
-    "n_calibracion": 3578,
+    "n_calibracion": 3665,
     "c0": 0.345,
     "c1": 0.051
   },
@@ -117,20 +118,20 @@
         "sesgo_hora_min": -15.0
       },
       "ina": {
-        "n": 185,
+        "n": 188,
         "mae_alt_m": 0.144,
         "sesgo_alt_m": 0.017,
-        "mae_hora_min": 56.0,
-        "sesgo_hora_min": 19.3
+        "mae_hora_min": 55.6,
+        "sesgo_hora_min": 18.6
       }
     },
     "Pilote Norden": {
       "mod": {
-        "n": 204,
-        "mae_alt_m": 0.254,
-        "sesgo_alt_m": -0.006,
-        "mae_hora_min": 54.3,
-        "sesgo_hora_min": 17.6
+        "n": 208,
+        "mae_alt_m": 0.251,
+        "sesgo_alt_m": -0.007,
+        "mae_hora_min": 53.6,
+        "sesgo_hora_min": 17.4
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T20:07:10.758500Z",
+  "actualizado": "2026-12-26T19:06:20.092427Z",
   "dias": [
     "2026-09-29",
     "2026-09-30",
@@ -76,12 +76,13 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "modelo_norden": {
-    "n_calibracion": 3837,
-    "c0": 0.343,
-    "c1": 0.051
+    "n_calibracion": 3921,
+    "c0": 0.342,
+    "c1": 0.05
   },
   "por_estacion": {
     "Oyarvide (Punta Indio)": {
@@ -120,20 +121,20 @@
         "sesgo_hora_min": -15.0
       },
       "ina": {
-        "n": 195,
-        "mae_alt_m": 0.145,
-        "sesgo_alt_m": 0.018,
-        "mae_hora_min": 56.2,
-        "sesgo_hora_min": 17.8
+        "n": 199,
+        "mae_alt_m": 0.148,
+        "sesgo_alt_m": 0.021,
+        "mae_hora_min": 56.3,
+        "sesgo_hora_min": 17.9
       }
     },
     "Pilote Norden": {
       "mod": {
-        "n": 215,
-        "mae_alt_m": 0.247,
+        "n": 217,
+        "mae_alt_m": 0.246,
         "sesgo_alt_m": -0.008,
-        "mae_hora_min": 54.0,
-        "sesgo_hora_min": 15.6
+        "mae_hora_min": 53.7,
+        "sesgo_hora_min": 15.4
       }
     }
   }

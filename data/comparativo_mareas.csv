@@ -2349,3 +2349,34 @@ fecha,estacion,evento,real_hora,real_alt,shn_hora,shn_alt,shn_err_min,shn_err_m,
 2026-12-26,Pilote Norden,PLEAMAR,06:52,1.47,no pronostica,,,,no pronostica,,,,07:00,1.38,-8,0.09
 2026-12-26,Pilote Norden,BAJAMAR,13:12,0.88,no pronostica,,,,no pronostica,,,,13:20,0.71,-8,0.17
 2026-12-26,Pilote Norden,PLEAMAR,19:15,1.78,no pronostica,,,,no pronostica,,,,20:00,1.59,-45,0.19
+2026-12-27,Mar del Plata,BAJAMAR,03:02,1.17,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Mar del Plata,PLEAMAR,08:43,2.32,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Mar del Plata,BAJAMAR,17:59,0.21,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,San Clemente,PLEAMAR,00:20,2.32,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,San Clemente,BAJAMAR,06:16,1.06,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,San Clemente,PLEAMAR,11:46,2.45,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,San Clemente,BAJAMAR,19:52,0.6,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Atalaya,PLEAMAR,05:03,2.51,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Atalaya,BAJAMAR,13:00,1.3,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Atalaya,PLEAMAR,18:24,2.31,no pronostica,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Oyarvide (Punta Indio),PLEAMAR,02:48,2.38,sin dato,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Oyarvide (Punta Indio),BAJAMAR,11:31,1.01,sin dato,,,,no pronostica,,,,no disponible,,,
+2026-12-27,Oyarvide (Punta Indio),PLEAMAR,15:45,2.14,sin dato,,,,no pronostica,,,,no disponible,,,
+2026-12-27,La Plata,BAJAMAR,00:57,1.22,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,La Plata,PLEAMAR,06:56,2.5,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,La Plata,BAJAMAR,14:52,1.36,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,La Plata,PLEAMAR,19:07,2.26,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,Buenos Aires,BAJAMAR,00:52,1.26,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,Buenos Aires,PLEAMAR,08:17,2.64,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,Buenos Aires,BAJAMAR,16:52,1.26,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,Buenos Aires,PLEAMAR,21:22,2.45,sin dato,,,,sin dato,,,,no disponible,,,
+2026-12-27,San Fernando,BAJAMAR,04:22,1.38,sin dato,,,,03:40,1.33,42,0.05,no disponible,,,
+2026-12-27,San Fernando,PLEAMAR,09:12,2.6,sin dato,,,,08:55,1.97,17,0.63,no disponible,,,
+2026-12-27,San Fernando,BAJAMAR,17:57,1.33,sin dato,,,,16:10,1.13,107,0.2,no disponible,,,
+2026-12-27,Martín García,BAJAMAR,03:32,1.64,no pronostica,,,,sin dato,,,,no disponible,,,
+2026-12-27,Martín García,PLEAMAR,08:52,2.62,no pronostica,,,,sin dato,,,,no disponible,,,
+2026-12-27,Martín García,BAJAMAR,17:57,1.67,no pronostica,,,,sin dato,,,,no disponible,,,
+2026-12-27,Pilote Norden,BAJAMAR,01:22,1.26,no pronostica,,,,no pronostica,,,,02:20,1.1,-58,0.16
+2026-12-27,Pilote Norden,PLEAMAR,07:07,2.44,no pronostica,,,,no pronostica,,,,09:00,1.33,-112,1.11
+2026-12-27,Pilote Norden,BAJAMAR,15:02,1.36,no pronostica,,,,no pronostica,,,,14:00,0.79,62,0.57
+2026-12-27,Pilote Norden,PLEAMAR,20:22,2.19,no pronostica,,,,no pronostica,,,,21:00,1.8,-38,0.39

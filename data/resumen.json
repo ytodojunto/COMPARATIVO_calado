@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T23:57:39.251949Z",
+  "actualizado": "2026-12-29T21:33:24.666583Z",
   "dias": [
     "2026-09-29",
     "2026-09-30",
@@ -82,9 +82,9 @@
     "2026-12-27"
   ],
   "modelo_norden": {
-    "n_calibracion": 4106,
-    "c0": 0.349,
-    "c1": 0.049
+    "n_calibracion": 4191,
+    "c0": 0.363,
+    "c1": 0.05
   },
   "por_estacion": {
     "Oyarvide (Punta Indio)": {
